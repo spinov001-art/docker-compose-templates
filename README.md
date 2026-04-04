@@ -199,6 +199,6 @@ docker compose down -v
 
 ## Author
 
-**Alex Spinov** — [GitHub](https://github.com/Spinov001) | [Dev.to](https://dev.to/0012303)
+**Alex Spinov** — [GitHub](https://github.com/Spinov001) | [Portfolio](https://spinov001-art.github.io)
 
 ⭐ Star if useful!
